@@ -284,6 +284,10 @@ ip-diagram-creator/
 - 从平台、课程、社媒或设计网站看到的图，不要直接放进仓库。
 - 如果输出图片要用于商业宣传、课程销售或广告投放，先确认肖像权、商标和平台规则。
 
+## 维护来源
+
+本仓库是 [haloshin/ip-diagram-creator](https://github.com/haloshin/ip-diagram-creator) 的 Fork。角色三件套、手绘图解与知识卡工作流沿自直接上游。本分支维护 PPT 演讲模式、角色与生成记录核验，以及安装副本一致性检查。软件许可见 [MIT LICENSE](LICENSE)。示例人物、肖像及第三方素材按各自来源和授权范围使用。
+
 ## 致谢
 
 本项目的白底手绘正文配图流程、先理解内容再生成 shot list 的思路，受到 Ian Xiaohei Illustrations 启发：
